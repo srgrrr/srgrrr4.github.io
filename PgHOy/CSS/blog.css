@@ -1,0 +1,100 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+
+
+header{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+margin-top:10px;
+}
+
+nav li{
+margin:0 15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+
+
+.titulo{
+text-align:center;
+margin:30px;
+font-size:32px;
+}
+
+
+
+.contenedor-blog{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.post{
+background:white;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.post img{
+width:100%;
+}
+
+.post h3{
+padding:15px;
+}
+
+.fecha{
+padding:0 15px;
+color:gray;
+font-size:14px;
+}
+
+.post p{
+padding:15px;
+}
+
+.leer{
+display:inline-block;
+margin:15px;
+background:#111;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.leer:hover{
+background:#e63946;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
